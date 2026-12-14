@@ -59,8 +59,6 @@ Caffeine本地缓存工具
 
 支持可靠消息、延迟消息的RabbitMQ工具
 
-JDK自带延迟队列DelayQueue
-
 基于CompletableFuture和CountDownLatch的并发任务处理方案
 
 高并发高精度的视频进度记录和回放解决方案
