@@ -1,0 +1,27 @@
+# Created by .ignore support plugin (hsz.mobi)
+### Example user template template
+### Example user template
+
+# IntelliJ project files
+.idea
+*.iml
+out
+gen
+target
+*.class
+
+*.log
+.settings
+.project
+logs
+job
+
+# 本地敏感配置（云服务密钥、支付密钥等），不要提交到仓库
+**/bootstrap-secret.yml
+.env
+.env.*
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
